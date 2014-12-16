@@ -1,6 +1,14 @@
 The Highcharts implementation attempts to closely follow the [Highcharts API](http://api.highcharts.com/highcharts). We make some concessions to support alternative default values, and to accommodate the differences between javascript and scala while preserving simplicity (such as 22-field case classes).
 
-The current repl API supports the original series types from `3.0.6` and we are slowly updating to `4.0.4`. Methods are defined by plot type, and consume both data and functions: `area`, `areaspline`, `bar`, `column`, `line`, `pie`, `scatter`, `spline` By means of example:
+To create or modify `Highchart` objects, you should import `com.quantifind.charts.highcharts` for the types and `com.quantifind.charts.highcharts.Highchart._` for implicit conversions.
+
+You can then instantiate an object like so:
+
+```
+Highchart(Seq(Series(Seq(Data(1, 2)))), chart = Chart(zoomType = Zoom.xy), yAxis = None)
+```
+
+The current repl API supports the original series types from `3.0.6` and we are slowly updating to `4.0.4`. You can pass any highchart object to `plot`, or use methods defined by the `Highcharts` plot type (recommended), which consume both data and functions: `area`, `areaspline`, `bar`, `column`, `line`, `pie`, `scatter`, `spline`. By means of example:
 
     import com.quantifind.charts.repl.Highcharts._
 
