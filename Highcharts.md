@@ -18,3 +18,18 @@ we are developing further support for more customized plots. For example, linear
 
 ![regression](https://github.com/quantifind/scala-highcharts/blob/master/images/regression.png)
 
+You can then make stylistic changes to your plot. You can add a `title`, `xAxis`, `yAxis`, `legend`, as well as `hold` and `unhold` plots, which causes plots to layer on top-of each other, and change the plots to be `stack`ed, where appropriate:
+
+```
+import com.quantifind.charts.repl.Highcharts._
+bar((0 until 20).map(_ % 8))
+hold
+bar((0 until 20).map(_ % 4))
+stack()
+title("Stacked Bars")
+xAxis("Quantity")
+yAxis("Price")
+legend(List("Blue", "Black"))
+```
+
+![Stylized](https://github.com/quantifind/wisp/blob/master/images/stylized.png)
