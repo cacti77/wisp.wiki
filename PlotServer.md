@@ -1,1 +1,3 @@
-Wisp starts a plot server on a random port. Todo: this page
+When you first create a plot, wisp will attempt to fetch your ip using `java.net.InetAddress.getLocalHost.getCanonicalHostName` and start a server on a random port. It then tries to open the page in your browser using the unix command `open`. 
+
+You can also manually `startServer()` and `stopServer()`. The server maintains the history, and you can `undo()`, `redo()`, `clear()` or `clearAll()` (which hides a plot) and `delete()` or `deleteAll()` (which truly deletes the plot)
