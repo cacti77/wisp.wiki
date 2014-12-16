@@ -12,11 +12,11 @@ The current repl API supports the original series types from `3.0.6` and we are 
 
     import com.quantifind.charts.repl.Highcharts._
 
-    areaspline(0 until 6
+    areaspline(List(1, 2, 3, 4, 5), List(4, 1, 3, 2, 6))
 
 ![areaspline](https://github.com/quantifind/scala-highcharts/blob/master/images/areaspline.png)
 
-    pie(0 until 6)
+    pie(Seq(4, 4, 5, 9))
 
 ![pie](https://github.com/quantifind/scala-highcharts/blob/master/images/pie.png)
 
