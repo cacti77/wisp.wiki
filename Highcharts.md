@@ -20,6 +20,24 @@ The current repl API supports the original series types from `3.0.6` and we are 
 
 ![pie](https://github.com/quantifind/scala-highcharts/blob/master/images/pie.png)
 
+You can pass in
+
+* an `Iterable[Numeric]`
+* an `Iterable[(Numeric, Numeric)]`
+* an `(Iterable[Numeric], Iterable[Numeric])`
+* an `(Iterable[Numeric], Numeric => Numeric)`
+* an `(Numeric => Numeric, Iterable[Numeric])`
+
+To any of these functions. All of the following produce the same graph:
+
+```
+line((0 until 5).map(x => x -> x*x))
+line(Seq(0, 1, 4, 9, 16))
+line(List(0, 1, 2, 3, 4), Set(0, 1, 4, 9, 16))
+def f(x: Int): Int = scala.math.pow(x, 2).toInt
+line(0 to 4, f _)
+```
+
 we are developing further support for more customized plots. For example, linear-regression:
 
     regression((0 until 100).map(x => -x + scala.util.Random.nextInt(25)))
