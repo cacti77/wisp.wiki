@@ -1,0 +1,1 @@
+Highcharts is great, highcharts is fun, highcharts is for everyone. Todo: this page
