@@ -6,4 +6,4 @@ The implementation attempts to remain library-agnostic, to allow separate, paral
 
 * [[PlotServer]]
 * [[Highcharts]]
-* [[Vega]]
+* [[Vega - Experimental]]
