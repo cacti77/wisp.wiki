@@ -33,7 +33,7 @@ To any of these functions. All of the following produce the same graph:
 ```
 line((0 until 5).map(x => x -> x*x))
 line(Seq(0, 1, 4, 9, 16))
-line(List(0, 1, 2, 3, 4), Set(0, 1, 4, 9, 16))
+line(List(0, 1, 2, 3, 4), Set(0, 1, 9, 16, 4).toSeq,sorted)
 def f(x: Int): Int = scala.math.pow(x, 2).toInt
 line(0 to 4, f _)
 ```
