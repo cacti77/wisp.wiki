@@ -72,7 +72,7 @@ Highchart(Seq(Series(Seq(Data(1, 2)))), chart = Chart(zoomType = Zoom.xy), yAxis
 
 The current repl API supports the original series types from `3.0.6` and we are slowly updating to `4.0.4`. You can pass any highchart object to `plot`, or use methods defined by the `Highcharts` plot type (recommended), which consume both data and functions: `area`, `areaspline`, `bar`, `column`, `line`, `pie`, `scatter`, `spline`. By means of example:
 
-    import com.quantifind.charts.repl.Highcharts._
+    import com.quantifind.charts.Highcharts._
 
     areaspline(List(1, 2, 3, 4, 5), List(4, 1, 3, 2, 6))
 
@@ -109,7 +109,7 @@ we are developing further support for more customized plots. For example, linear
 You can then make stylistic changes to your plot. You can add a `title`, `xAxis`, `yAxis`, `legend`, as well as `hold` and `unhold` plots, which causes plots to layer on top-of each other, and change the plots to be `stack`ed, where appropriate:
 
 ```
-import com.quantifind.charts.repl.Highcharts._
+import com.quantifind.charts.Highcharts._
 bar((0 until 20).map(_ % 8))
 hold
 bar((0 until 20).map(_ % 4))
