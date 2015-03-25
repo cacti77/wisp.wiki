@@ -44,6 +44,12 @@ we are developing further support for more customized plots. For example, linear
 
 ![regression](https://github.com/quantifind/scala-highcharts/blob/master/images/regression.png)
 
+histogram
+
+    histogram(Seq(1, 2, 2, 3, 3, 4, 4, 4, 4, 4, 5, 5, 5, 6, 7), 7)
+
+![histogram](https://github.com/quantifind/scala-highcharts/blob/master/images/histogram.png)
+
 You can then make stylistic changes to your plot. You can add a `title`, `xAxis`, `yAxis`, `legend`, as well as `hold` and `unhold` plots, which causes plots to layer on top-of each other, and change the plots to be `stack`ed, where appropriate:
 
 ```
