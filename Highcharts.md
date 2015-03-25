@@ -44,7 +44,7 @@ we are developing further support for more customized plots. For example, linear
 
 ![regression](https://github.com/quantifind/scala-highcharts/blob/master/images/regression.png)
 
-histogram
+and histogram
 
     histogram(Seq(1, 2, 2, 3, 3, 4, 4, 4, 4, 4, 5, 5, 5, 6, 7), 7)
 
