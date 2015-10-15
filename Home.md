@@ -1,6 +1,6 @@
 This is a fork of [Wisp](https://github.com/quantifind/wisp). Apache [Zeppelin](https://zeppelin.incubator.apache.org/) has limited plotting capability, although it's growing all the time! The purpose of this fork is to allow Zeppelin users to create Highcharts plots within their Zeppelin notebook paragraphs using Scala syntax.
 
-# Build the code into a fat jar suitable for Apache Zeppelin
+##  Build the code into a fat jar suitable for Apache Zeppelin
 `$ git clone https://github.com/cacti77/wisp.git`
 `$ cd wisp`
 `$ sbt 'project wisp' ++2.10.5 assembly`
